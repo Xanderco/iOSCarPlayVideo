@@ -42,3 +42,6 @@ AppStoreMedia/AppIcon-1024.png
 MediaToAnalyze/
 Screenshots/
 ReferenceMedia/
+
+# Graphify knowledge graph output
+graphify-out/
